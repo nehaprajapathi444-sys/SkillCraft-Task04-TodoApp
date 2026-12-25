@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | To-Do App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+            <div>
+                <p class="welcome-text">WELCOME TO YOUR WORKSPACE</p>
+                <h1>My Tasks<span>.</span></h1>
+                <p class="subtitle">Plan your day, one task at a time.</p>
+            </div>
+
+            <div class="date-display" id="today-date"></div>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <p>Total Tasks</p>
+                <h2 id="total-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Completed</p>
+                <h2 id="completed-count">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending</p>
+                <h2 id="pending-count">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Add Task -->
+        <section class="task-form-section">
+
+            <h2>Add a New Task</h2>
+
+            <form id="task-form">
+
+                <div class="input-group">
+                    <label for="task-input">Task Name</label>
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What do you need to do?"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="input-group">
+                        <label for="task-category">Category</label>
+                        <select id="task-category">
+                            <option value="Personal">Personal</option>
+                            <option value="Work">Work</option>
+                            <option value="Study">Study</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="task-date">Due Date</label>
+                        <input type="date" id="task-date">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="task-time">Due Time</label>
+                        <input type="time" id="task-time">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="add-task-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="tasks-section">
+
+            <div class="tasks-heading">
+                <h2>My Task List</h2>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="pending">Pending</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+
+            <div id="task-list" class="task-list">
+
+                <div class="empty-message">
+                    <h3>No tasks yet!</h3>
+                    <p>Add your first task to get started.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>Stay organized. Stay productive. <span>✦</span> SkillCraft Technology</p>
+        </footer>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
